@@ -1,0 +1,29 @@
+{
+  "name": "foundd",
+  "displayName": "Foundd",
+  "version": "1.4.1",
+  "description": "Without good data, your agent gives generic advice. Keyword research, competitor research, backlinks, and site audits.",
+  "author": {
+    "name": "Foundd",
+    "url": "https://app.get-foundd.com"
+  },
+  "homepage": "https://app.get-foundd.com",
+  "repository": "https://github.com/bardaldigital/foundd",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "serp",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "local-seo"
+  ],
+  "mcpServers": {
+    "foundd": {
+      "type": "http",
+      "url": "https://app.get-foundd.com/mcp"
+    }
+  }
+}

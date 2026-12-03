@@ -1,0 +1,25 @@
+{
+  "name": "foundd",
+  "version": "1.4.1",
+  "description": "SEO made simple. Research keywords and competitors, audit sites, track rankings, and use Search Console data from your agent.",
+  "author": {
+    "name": "Bardal Digital",
+    "email": "tor@bardaldigital.no"
+  },
+  "homepage": "https://app.get-foundd.com",
+  "repository": "https://github.com/bardaldigital/foundd",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "competitor-research",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "local-seo"
+  ],
+  "logo": "https://raw.githubusercontent.com/bardaldigital/foundd/main/logo.png",
+  "skills": "skills",
+  "mcpServers": "mcp.json"
+}

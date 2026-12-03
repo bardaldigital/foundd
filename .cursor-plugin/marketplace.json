@@ -1,0 +1,17 @@
+{
+  "name": "foundd",
+  "owner": {
+    "name": "Bardal Digital",
+    "email": "tor@bardaldigital.no"
+  },
+  "metadata": {
+    "description": "Foundd's official Cursor plugin marketplace."
+  },
+  "plugins": [
+    {
+      "name": "foundd",
+      "source": "plugins/foundd",
+      "description": "SEO made simple. Research keywords and competitors, audit sites, track rankings, and use Search Console data from your agent."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "foundd",
+  "owner": {
+    "name": "Foundd",
+    "url": "https://app.get-foundd.com"
+  },
+  "description": "Foundd's official Codex plugin marketplace.",
+  "plugins": [
+    {
+      "name": "foundd",
+      "source": "./plugins/foundd",
+      "description": "Without good data, your agent gives generic advice. Keyword research, competitor research, backlinks, and site audits.",
+      "category": "Productivity"
+    }
+  ]
+}
